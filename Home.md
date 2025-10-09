@@ -1,11 +1,10 @@
-# Where to order
 
-Pre-orders are now available on the [Arribada website](https://arribada.org/arribada-smd/) and will close in February. This phase helps us better size the next production batch and saves money for early adopters. After the pre-order period, sales will open on the Arribada website. 
-Three kits are available: 
-* the SMD Module module alone,
-* the Wings-SMD (with an SMD Module module soldered)
-* the full kit includes the Wings-SMD board and a ready-flashed Feather board for immediate communication.
+## 🌍 Where to Buy
 
+The **Arribada Argos SMD** module is available for purchase directly from Arribada’s official store:  
+👉 [**Buy the Arribada Argos SMD Module**](https://arribada.org/arribada-smd/)
+
+Visit the [Arribada SMD product page](https://arribada.org/arribada-smd/) for up-to-date information, technical documentation, and certification details.
 
 
 # Overview

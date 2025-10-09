@@ -1,5 +1,4 @@
-
-## 🌍 Where to Buy
+# 🌍 Where to Buy
 
 The **Arribada Argos SMD** module is available for purchase directly from Arribada’s official store:  
 👉 [**Buy the Arribada Argos SMD Module**](https://arribada.org/arribada-smd/)

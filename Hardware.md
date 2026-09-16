@@ -54,7 +54,8 @@ Without these dedicated power supplies, the Argos-SMD module cannot function as 
 The following image shows the pinout of the Argos-SMD.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a3fc2453-5d10-41ba-b35f-83ceb530be95" alt="Block Diagram">
+<img width="1254" height="1418" alt="smd_pin_out" src="https://github.com/user-attachments/assets/551a37cc-735e-415b-8ab5-e3c0b7df9d68" />
+
 </p>
 
 - The **NRST** pin already includes a pull-up resistor and an ESD protection.
@@ -84,7 +85,7 @@ Integrating the Argos-SMD module into your design requires attention to several 
   * For a pre-certified device, the power amplifier (GR5504) must be powered by a dedicated 3.3V supply provided by a low dropout regulator (LDO) from the TPS63901 family. This specific LDO ensures low quiescent current and can deliver up to 400 mA at 3.3V, which is essential for the PA's optimal performance and for achieving pre-certification. 
   * Warning: If an alternative LDO is used, the device will not retain its pre-certified status, and the full certification process must be repeated.
 * GPIO for Wake-Up:
-  * If your application requires power management, a dedicated GPIO can be used to control a wake-up signal. This enables the module to enter low-power modes and be activated on demand.
+  * If your application requires power management, connect a host GPIO to **PB3 (pad P23)**. With the default firmware, PB3 is the STM32WL55 WKUP3 pin (active HIGH), used to wake the module from STANDBY or SHUTDOWN. Hold it LOW (driven or with an external pull-down) while the module sleeps. See the firmware [Low Power Modes](https://github.com/arribada/argos-smd-at-kineis-firmware/wiki/8-%E2%80%90-Low-Power-Modes) page.
 * PI Filter on the Antenna:
   * To maximize RF performance and reduce noise, a PI filter should be incorporated on the antenna line. This filter is crucial for maintaining high-quality satellite uplink communication.
 

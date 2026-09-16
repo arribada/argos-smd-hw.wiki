@@ -90,7 +90,7 @@ Integrating the Argos-SMD module into your design requires attention to several 
 * PI Filter on the Antenna:
   * The antenna output is pad P18 (50 Ω). To maximize RF performance and reduce noise, a PI filter (matching network) should be incorporated on the antenna line, close to the pad. This filter is crucial for maintaining high-quality satellite uplink communication. The u.FL connector is only present on the Wings-SMD board.
 
-By addressing these integration requirements, you can ensure that the Argos-SMD module functions reliably—whether as a standalone unit or as a co-processor—while maintaining its pre-certified performance and efficiency.
+By addressing these integration requirements, you can ensure that the Argos-SMD module functions reliably (whether as a standalone unit or as a co-processor) while maintaining its pre-certified performance and efficiency.
 
 In order to enable satellite communication, users must request a unique 32-bit ID, address, and secret key that will be uploaded to the device’s flash memory. These credentials are necessary for authentic satellite uplink operations. For new Argos users, please refer to the [aros-system.org](https://www.aros-system.org/) page for detailed instructions on how to request your credentials. For existing clients with an account, a 32-bit ID will be added to your account upon request.
 

@@ -6,10 +6,7 @@
 * Core Supply (VDD): 1.8V to 3.6V, typical 3.3V
 * Backup Supply (VBAT): 1.55V to 3.6V (RTC/backup domain only, not useful with the default firmware: tie it to VDD)
 * External Power Amplifier (VDD_EXTPA): 3.3V nominal (required to reach the specified RF output power)
-**LPM wake-up pin with the default firmware: PB3 (module pad P23, WKUP3).**
-- Active HIGH: drive PB3 HIGH to wake the module from STANDBY or SHUTDOWN, keep it LOW otherwise.
-    - PB3 is shared with **SWO**. Do not use the optional SWO trace on designs that rely on the wake-up pin, and do not leave PB3 floating (the internal pull is disabled while WKUP3 is armed, which can cause false wake-ups).- **LPM (Low Power Mode) with the default firmware is set to PB13.**
-    - PB13 (pad P0) is a free GPIO and is **not** used for wake-up.
+
 **Power Consumption:** 
 * TX Power: 26 dBm (~400 mW) @ 250mA
 * Low power modes (measured, SMD_PA board, UART): None 5.5 mA, Sleep 2.5 mA, STOP 1.38 mA, Standby ~0.93 µA, Shutdown ~0.93 µA (see [Low Power Modes](https://github.com/arribada/argos-smd-at-kineis-firmware/wiki/8-%E2%80%90-Low-Power-Modes))
